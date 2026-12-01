@@ -29,6 +29,7 @@
 - Alternancias del horario: `COM_ALTERNAN_DEFECTO` (solo Quintero en 0801/0802, CSI) + parámetro `comisiones_alternan`; faltan los demás pares.
 
 ## Pendientes
+- Diagnóstico pedagógico por áreas/grados + entrega pedagógica: vista preliminar en docs/vista_previa/Diagnostico_Pedagogico_Areas_PRELIMINAR.html (generador scripts/generar_diagnostico_preliminar.js). Falta que el usuario la revise y decida modelo pedagógico, rúbrica, fechas y qué se integra a la app.
 - Actas de período: la promoción solo aparece en el acta final; el usuario sugiere una vista «promoción parcial» (estado de áreas por período). Pendiente de definir.
 - Mac (Safari): no hay permisos que activar en la app; probar Chrome, ventana privada con UNA cuenta de Google, o Safari → Ajustes → Privacidad → desmarcar «Impedir seguimiento entre sitios» y permitir ventanas emergentes. Google muestra «No se pudo abrir el archivo»; pedir el enlace completo (termina en `/exec`) y probar en Chrome/ventana privada, una sola cuenta de Google.
 Auditoría completa de velocidad con todos los grados. Capturas de los manuales desactualizadas. El usuario debe correr «unificar actas duplicadas» y corregir `grupo` de promovidos (p. ej. Valencia Ibarra Keyla Johana → 1001).

@@ -890,3 +890,4 @@ Ampliación 10 (2026-11-16): enlace con el libro de asistencia y año escolar: d
 - 2026-11-26 (-w): Áreas con reprobados en fila propia (nombre en una línea), estadística por curso en Listados, indicadores de scroll ambos lados, botones ☰◀▶▲▼, aviso reprueba-todas, recomendaciones por período; guía/manual/infografía/tarjetas con ilustraciones (scripts/ilustraciones_comisiones.js).
 - 2026-12-01: vista preliminar del diagnóstico pedagógico por áreas (sin integrar a la app).
 - 2026-12-01: vista preliminar del diagnóstico ajustada (Caminar Secundaria 1/2, FODA con amenazas, plan con objetivo/meta, Saber, ítems agregables, botón volver, aviso de dependencia del acta).
+- 2026-12-01: diagnóstico preliminar usa modelo tentativo histórico-socioconstructivista + aprendizaje significativo (pendiente comité de calidad y asesoría Consejo Noruego).

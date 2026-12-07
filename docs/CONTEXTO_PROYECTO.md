@@ -891,3 +891,4 @@ Ampliación 10 (2026-11-16): enlace con el libro de asistencia y año escolar: d
 - 2026-12-01: vista preliminar del diagnóstico pedagógico por áreas (sin integrar a la app).
 - 2026-12-01: vista preliminar del diagnóstico ajustada (Caminar Secundaria 1/2, FODA con amenazas, plan con objetivo/meta, Saber, ítems agregables, botón volver, aviso de dependencia del acta).
 - 2026-12-01: diagnóstico preliminar usa modelo tentativo histórico-socioconstructivista + aprendizaje significativo (pendiente comité de calidad y asesoría Consejo Noruego).
+- 2026-12-07: archivo de contexto para proyecto nuevo (docs/CONTEXTO_NUEVO_PROYECTO.md); ESTADO_ACTUAL al día.
